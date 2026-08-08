@@ -1,0 +1,5 @@
+{
+  "source": "data/factsheet.pdf",
+  "chunks": 262,
+  "retrieval": "TF-IDF + FAISS cosine similarity"
+}
